@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+:root {
+  /* ---- Blueprint token system ---- */
+  --ink-900: #071a33;   /* deepest bg */
+  --ink-800: #0b2545;   /* base bg */
+  --ink-700: #123561;   /* panel bg */
+  --ink-600: #1b4272;   /* raised panel */
+  --line: #21507f;      /* grid + hairlines */
+  --line-soft: #1a3c63; /* faint grid */
+  --paper: #eef3f8;     /* primary text */
+  --paper-dim: #aebdd4; /* secondary text */
+  --muted: #7d93b3;     /* tertiary / labels */
+  --copper: #e8a33d;    /* primary accent */
+  --copper-dim: #9c703a;
+  --cyan: #7db8dc;      /* secondary accent */
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+@theme inline {
+  --color-ink-900: var(--ink-900);
+  --color-ink-800: var(--ink-800);
+  --color-ink-700: var(--ink-700);
+  --color-ink-600: var(--ink-600);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-paper: var(--paper);
+  --color-paper-dim: var(--paper-dim);
+  --color-muted: var(--muted);
+  --color-copper: var(--copper);
+  --color-copper-dim: var(--copper-dim);
+  --color-cyan: var(--cyan);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ink-800);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  color: var(--paper);
+  font-family: var(--font-body, "Inter", sans-serif);
+}
+
+::selection {
+  background: var(--copper);
+  color: var(--ink-900);
+}
+
+/* Visible keyboard focus, everywhere */
+:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---- Blueprint sheet / drafting-corner utilities ---- */
+.sheet {
+  position: relative;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--ink-700), var(--ink-800));
+}
+
+.sheet::before,
+.sheet::after,
+.sheet .tick-tl,
+.sheet .tick-br {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.sheet::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--copper);
+  border-left: 2px solid var(--copper);
+}
+
+.sheet::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--copper);
+  border-right: 2px solid var(--copper);
+}
+
+.label-tag {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hairline {
+  border-color: var(--line);
+}
+
+/* Reveal-on-scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Custom scrollbar to match theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ink-800);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ink-600);
+  border: 2px solid var(--ink-800);
+}
+
+/* ---- Schematic diagram animation ---- */
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -32;
+  }
+}
+
+.flow-line {
+  animation: dash-flow 1.6s linear infinite;
+}
+
+@keyframes node-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+
+.node-pulse {
+  animation: node-pulse 2.4s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-line {
+    animation: none;
+  }
+  .node-pulse {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* ---- Page loader ---- */
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: spin-slow 2.6s linear infinite;
+}

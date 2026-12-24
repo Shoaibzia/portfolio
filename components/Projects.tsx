@@ -29,15 +29,14 @@ export default function Projects() {
 
   return (
     <section id="projects" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-20">
         <Reveal>
           <p className="label-tag">Projects</p>
           <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold text-paper sm:text-4xl">
-            Selected drawings
+            Selected projects
           </h2>
           <p className="mt-3 max-w-xl text-sm text-paper-dim">
-            {projects.length} builds pulled from the set. Each one a different
-            structure, same attention to load-bearing detail.
+            {projects.length} projects, with a link to each site.
           </p>
         </Reveal>
 

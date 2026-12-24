@@ -25,7 +25,7 @@ export default function Nav() {
   return (
     <header
       className={`sticky top-0 z-50 border-b transition-colors ${
-        scrolled
+        scrolled || open
           ? "border-line bg-ink-900/90 backdrop-blur"
           : "border-transparent bg-transparent"
       }`}
@@ -43,14 +43,15 @@ export default function Nav() {
               href={link.href}
               className="group flex items-center gap-2 rounded-sm px-3 py-2 font-mono text-xs tracking-wider text-paper-dim transition-colors hover:text-copper"
             >
-              <span className="text-[10px] text-muted group-hover:text-copper">
+              {/* <span className="text-[10px] text-muted group-hover:text-copper">
                 {link.code}
-              </span>
+              </span> */}
               {link.label.toUpperCase()}
             </a>
           ))}
           <a
-            href="/resume.pdf"
+            href="/shoaibZiaFullStack.pdf"
+            download="Shoaib_Zia_CV.pdf"
             className="ml-3 rounded-sm border border-copper/60 px-3 py-2 font-mono text-xs tracking-wider text-copper transition-colors hover:bg-copper hover:text-ink-900"
           >
             RESUME ↓
@@ -65,18 +66,18 @@ export default function Nav() {
           className="flex h-9 w-9 flex-col items-center justify-center gap-1.5 border border-line md:hidden"
         >
           <span
-            className={`h-px w-4 bg-paper transition-transform ${
-              open ? "translate-y-[3px] rotate-45" : ""
+            className={`h-0.5 w-5 bg-paper transition-transform ${
+              open ? "translate-y-2 rotate-45" : ""
             }`}
           />
           <span
-            className={`h-px w-4 bg-paper transition-opacity ${
+            className={`h-0.5 w-5 bg-paper transition-opacity ${
               open ? "opacity-0" : ""
             }`}
           />
           <span
-            className={`h-px w-4 bg-paper transition-transform ${
-              open ? "-translate-y-[3px] -rotate-45" : ""
+            className={`h-0.5 w-5 bg-paper transition-transform ${
+              open ? "-translate-y-2 -rotate-45" : ""
             }`}
           />
         </button>
@@ -92,12 +93,14 @@ export default function Nav() {
               onClick={() => setOpen(false)}
               className="flex items-center gap-3 border-b border-line-soft py-3 font-mono text-xs tracking-wider text-paper-dim last:border-none"
             >
-              <span className="text-[10px] text-muted">{link.code}</span>
+              {/* <span className="text-[10px] text-muted">{link.code}</span> */}
               {link.label.toUpperCase()}
             </a>
           ))}
           <a
-            href="/resume.pdf"
+            href="/shoaibZiaFullStack.pdf"
+            download="Shoaib_Zia_CV.pdf"
+            onClick={() => setOpen(false)}
             className="mt-3 border border-copper/60 px-3 py-2 text-center font-mono text-xs tracking-wider text-copper"
           >
             RESUME ↓

@@ -4,10 +4,10 @@ import SchematicDiagram from "./SchematicDiagram";
 export default function Hero() {
   return (
     <section id="top" className="relative border-b border-line">
-      <div className="mx-auto max-w-6xl px-6 py-10 pb-0 md:py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-20">
         <div className="grid gap-12 md:grid-cols-[1.15fr_0.85fr] md:items-center">
           <div>
-            <p className="label-tag mb-4">COVER</p>
+            <p className="label-tag mb-4">GUJRAT, PAKISTAN</p>
             <h1 className="font-[family-name:var(--font-display)] text-5xl font-semibold leading-[1.05] tracking-tight text-paper sm:text-6xl">
               Muhammad Shoaib Zia
             </h1>
@@ -26,7 +26,8 @@ export default function Hero() {
                 GET IN TOUCH
               </a>
               <a
-                href="/resume.pdf"
+                href="/shoaibZiaFullStack.pdf"
+                download="Shoaib_Zia_CV.pdf"
                 className="border border-line px-5 py-2.5 font-mono text-xs tracking-wider text-paper transition-colors hover:border-copper hover:text-copper"
               >
                 DOWNLOAD RESUME ↓

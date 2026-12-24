@@ -7,7 +7,7 @@ export default function Footer() {
 
   return (
     <section id="contact">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-20">
         <Reveal>
           {/* <p className="label-tag">SHEET 05 / APPROVAL STAMP</p> */}
           <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold text-paper sm:text-4xl">
@@ -53,7 +53,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-line pt-6 font-mono text-[11px] text-muted sm:flex-row sm:items-center">
           <p>
-            © {year} {profile.name}. All drawings final.
+            © {year} {profile.name}. All rights reserved.
           </p>
           <p>Built with Next.js · {profile.location}</p>
         </div>

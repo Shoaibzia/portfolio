@@ -4,15 +4,14 @@ import { skillGroups } from "@/lib/data";
 export default function Skills() {
   return (
     <section id="skills" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-20">
         <Reveal>
           <p className="label-tag">Skills</p>
           <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold text-paper sm:text-4xl">
-            Materials &amp; specification
+            What I work with
           </h2>
           <p className="mt-3 max-w-xl text-sm text-paper-dim">
-            The tools, languages, and frameworks called out in every build,
-            grouped the way a schedule groups materials by type.
+            The tools and frameworks I used on client projects, grouped by type.
           </p>
         </Reveal>
 

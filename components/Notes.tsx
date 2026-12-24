@@ -4,7 +4,7 @@ import { education, languages } from "@/lib/data";
 export default function Notes() {
   return (
     <section id="education" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-20">
         <Reveal>
           {/* <p className="label-tag">Education &amp; languages</p> */}
           <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold text-paper sm:text-4xl">

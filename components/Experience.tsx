@@ -4,15 +4,15 @@ import { experience } from "@/lib/data";
 export default function Experience() {
   return (
     <section id="experience" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-20">
         <Reveal>
           <p className="label-tag">Experience</p>
           <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold text-paper sm:text-4xl">
-            Career revisions
+            Where I&apos;ve worked
           </h2>
           <p className="mt-3 max-w-xl text-sm text-paper-dim">
-            Every real set of drawings carries a revision table. This one tracks
-            roles instead of redlines.
+            Four years at a web development agency, building for clients in the
+            US and Europe.
           </p>
         </Reveal>
 

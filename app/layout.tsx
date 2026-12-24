@@ -12,9 +12,17 @@ import DotBackground from "@/components/DotBackground";
 import PageLoader from "@/components/PageLoader";
 
 export const metadata: Metadata = {
-  title: "Muhammad Shoaib Zia — Senior Full Stack Developer",
+  metadataBase: new URL("https://shoaibziadev.vercel.app"),
+  title: "Muhammad Shoaib Zia | Next.js Developer",
   description:
-    "Portfolio of Muhammad Shoaib Zia, Senior Full Stack Developer specializing in React.js, Next.js, TypeScript, and Node.js. 5+ years architecting scalable, high-performance web applications.",
+    "Portfolio of Muhammad Shoaib Zia, a Next.js developer in Pakistan with 4 years of agency experience building Next.js frontends on headless WordPress with GraphQL.",
+  openGraph: {
+    title: "Muhammad Shoaib Zia | Next.js Developer",
+    description:
+      "Next.js developer with 4 years of agency experience. Headless WordPress, GraphQL, TypeScript.",
+    url: "https://shoaibziadev.vercel.app",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

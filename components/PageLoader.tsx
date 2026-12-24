@@ -91,10 +91,14 @@ export default function PageLoader({ children }: { children: ReactNode }) {
                 strokeDasharray="30 200"
                 strokeLinecap="round"
               />
-              <path d="M32 10 V20 M32 44 V54 M10 32 H20 M44 32 H54" stroke="var(--muted)" strokeWidth="1" />
+              <path
+                d="M32 10 V20 M32 44 V54 M10 32 H20 M44 32 H54"
+                stroke="var(--muted)"
+                strokeWidth="1"
+              />
             </svg>
 
-            <p className="label-tag mt-5">Rendering drawing set</p>
+            <p className="label-tag mt-5">Loading portfolio</p>
 
             <p className="mt-2 font-mono text-4xl font-medium tabular-nums text-copper">
               {String(displayProgress).padStart(3, "0")}%
@@ -107,7 +111,9 @@ export default function PageLoader({ children }: { children: ReactNode }) {
               />
             </div>
 
-            <p className="sr-only">Loading page, {displayProgress} percent complete.</p>
+            <p className="sr-only">
+              Loading page, {displayProgress} percent complete.
+            </p>
           </div>
         </div>
       )}

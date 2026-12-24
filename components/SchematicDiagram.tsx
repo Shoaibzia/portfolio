@@ -16,23 +16,23 @@ const NODES: Array<{
     x: 70,
     y: 110,
     label: "FRONTEND",
-    sub: "React.js · Next.js",
+    sub: "Next.js · React.js",
     align: "start",
   },
   {
     x: 220,
     y: 150,
     label: "API LAYER",
-    sub: "REST · GraphQL",
+    sub: "WPGraphQL · REST",
     align: "middle",
   },
-  { x: 380, y: 90, label: "BACKEND", sub: "Node.js · Express", align: "end" },
-  { x: 380, y: 210, label: "CMS", sub: "WordPress", align: "end" },
+  { x: 380, y: 90, label: "BACKEND", sub: "PHP · MySQL", align: "end" },
+  { x: 380, y: 210, label: "CMS", sub: "WordPress · ACF", align: "end" },
   {
     x: 300,
     y: 260,
-    label: "END USERS",
-    sub: "thousands, concurrent",
+    label: "VISITORS",
+    sub: "any device",
     align: "middle",
   },
 ];
@@ -168,7 +168,7 @@ export default function SchematicDiagram() {
       viewBox="0 0 460 300"
       className="h-auto w-full max-w-md"
       role="img"
-      aria-label="Schematic of Shoaib's technical stack: client interfaces connect through a frontend layer built in React and Next.js, into an API layer of REST and GraphQL services, out to Node.js/Express and WordPress, serving end users. Animated dots show data flowing through the pipeline."
+      aria-label="Schematic of Shoaib's technical stack: client devices connect through a Next.js and React frontend, into an API layer of WPGraphQL and REST, out to a PHP and MySQL backend and a WordPress CMS, serving visitors. Animated dots show data flowing through the pipeline."
     >
       {LINKS.map((l, i) => (
         <Link key={i} {...l} animate={animate} />

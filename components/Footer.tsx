@@ -23,7 +23,7 @@ export default function Footer() {
           <div className="sheet mt-10 p-8">
             <span className="tick-tl" />
             <span className="tick-br" />
-            <div className="grid gap-6 sm:grid-cols-3">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               <a href={`mailto:${profile.email}`} className="group">
                 <p className="label-tag">Email</p>
                 <p className="mt-1 font-mono text-sm text-paper transition-colors group-hover:text-copper">
@@ -45,6 +45,17 @@ export default function Footer() {
                 <p className="label-tag">LinkedIn</p>
                 <p className="mt-1 break-all font-mono text-sm text-paper transition-colors group-hover:text-copper">
                   {profile.linkedin}
+                </p>
+              </a>
+              <a
+                href={profile.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group"
+              >
+                <p className="label-tag">GitHub</p>
+                <p className="mt-1 break-all font-mono text-sm text-paper transition-colors group-hover:text-copper">
+                  {profile.github}
                 </p>
               </a>
             </div>

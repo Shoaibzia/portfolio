@@ -9,6 +9,8 @@ export const profile = {
   summary:
     "Next.js developer with 4 years at a web development agency. I built Next.js frontends for clients in the US and Europe, pulling content from custom WordPress backends in PHP through GraphQL. I also built standalone Next.js apps with TypeScript and Redux Toolkit. I studied electrical engineering, and I still treat every interface like a structure that has to hold weight.",
   stack: ["Next.js", "React.js", "TypeScript", "GraphQL", "WordPress", "PHP"],
+  github: "github.com/Shoaibzia",
+  githubUrl: "https://github.com/Shoaibzia",
 };
 
 export const skillGroups = [

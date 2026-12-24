@@ -23,6 +23,12 @@ export const metadata: Metadata = {
     url: "https://shoaibziadev.vercel.app",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Muhammad Shoaib Zia | Next.js Developer",
+    description:
+      "Next.js developer with 4 years of agency experience. Headless WordPress, GraphQL, TypeScript.",
+  },
 };
 
 export default function RootLayout({

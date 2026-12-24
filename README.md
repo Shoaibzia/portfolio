@@ -15,7 +15,7 @@ Personal portfolio site, built with Next.js and styled like an engineering drawi
 ## Run it locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Shoaibzia/portfolio
 cd portfolio
 npm install
 npm run dev

@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: "Muhammad Shoaib Zia | Next.js Developer",
   description:
     "Portfolio of Muhammad Shoaib Zia, a Next.js developer in Pakistan with 4 years of agency experience building Next.js frontends on headless WordPress with GraphQL.",
+  alternates: { canonical: "/" },
   openGraph: {
     title: "Muhammad Shoaib Zia | Next.js Developer",
     description:

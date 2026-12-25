@@ -6,13 +6,14 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 const INK_800 = "#0b2545";
-const INK_700 = "#123561";
 const LINE = "#21507f";
 const PAPER = "#eef3f8";
 const MUTED = "#7d93b3";
 const COPPER = "#e8a33d";
 
 export default function OpengraphImage() {
+  const [first, ...rest] = profile.name.split(" ");
+
   return new ImageResponse(
     <div
       style={{
@@ -30,13 +31,11 @@ export default function OpengraphImage() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
+          alignItems: "center",
+          justifyContent: "center",
           border: `2px solid ${LINE}`,
-          background: `linear-gradient(180deg, ${INK_700}, ${INK_800})`,
-          padding: 56,
         }}
       >
-        {/* corner marks, like the .sheet style on the site */}
         <div
           style={{
             position: "absolute",
@@ -63,7 +62,7 @@ export default function OpengraphImage() {
         <div
           style={{
             display: "flex",
-            fontSize: 26,
+            fontSize: 24,
             letterSpacing: 4,
             color: MUTED,
           }}
@@ -71,63 +70,42 @@ export default function OpengraphImage() {
           {profile.location.toUpperCase()}
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div
-            style={{
-              display: "flex",
-              fontSize: 84,
-              fontWeight: 700,
-              lineHeight: 1.05,
-              color: PAPER,
-            }}
-          >
-            {profile.name}
-          </div>
-          <div
-            style={{
-              display: "flex",
-              fontSize: 40,
-              marginTop: 16,
-              color: COPPER,
-            }}
-          >
-            {profile.role}
-          </div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            marginTop: 28,
+            fontSize: 92,
+            fontWeight: 700,
+            lineHeight: 1.05,
+            color: PAPER,
+          }}
+        >
+          <div style={{ display: "flex" }}>{first}</div>
+          <div style={{ display: "flex" }}>{rest.join(" ")}</div>
         </div>
 
         <div
           style={{
             display: "flex",
-            justifyContent: "space-between",
-            alignItems: "flex-end",
+            marginTop: 24,
+            fontSize: 40,
+            color: COPPER,
           }}
         >
-          <div
-            style={{
-              display: "flex",
-              flexWrap: "wrap",
-              gap: 12,
-              maxWidth: 780,
-            }}
-          >
-            {profile.stack.map((s) => (
-              <div
-                key={s}
-                style={{
-                  display: "flex",
-                  border: `1px solid ${LINE}`,
-                  padding: "8px 16px",
-                  fontSize: 24,
-                  color: MUTED,
-                }}
-              >
-                {s}
-              </div>
-            ))}
-          </div>
-          <div style={{ display: "flex", fontSize: 24, color: MUTED }}>
-            shoaibziadev.vercel.app
-          </div>
+          {profile.role}
+        </div>
+
+        <div
+          style={{
+            display: "flex",
+            marginTop: 36,
+            fontSize: 26,
+            color: MUTED,
+          }}
+        >
+          {profile.stack.slice(0, 3).join("  ·  ")}
         </div>
       </div>
     </div>,

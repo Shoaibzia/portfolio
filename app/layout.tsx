@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     description:
       "Next.js developer with 4 years of agency experience. Headless WordPress, GraphQL, TypeScript.",
   },
+  verification: { google: "FSVjbS3QJ6ABNfiDeM57XmXSFloLF78qyWgFcino30o" },
 };
 
 export default function RootLayout({

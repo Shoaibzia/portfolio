@@ -4,8 +4,8 @@ export const profile = {
   location: "Gujrat, Pakistan",
   phone: "+92 331-5090094",
   email: "shoaibzia42@gmail.com",
-  linkedin: "linkedin.com/in/muhammad-shoaib-zia-5992b820b",
-  linkedinUrl: "https://www.linkedin.com/in/muhammad-shoaib-zia-5992b820b/",
+  linkedin: "linkedin.com/in/muhammadshoaibzia/",
+  linkedinUrl: "https://www.linkedin.com/in/muhammadshoaibzia/",
   summary:
     "Next.js developer with 4 years at a web development agency. I built Next.js frontends for clients in the US and Europe, pulling content from custom WordPress backends in PHP through GraphQL. I also built standalone Next.js apps with TypeScript and Redux Toolkit. I studied electrical engineering, and I still treat every interface like a structure that has to hold weight.",
   stack: ["Next.js", "React.js", "TypeScript", "GraphQL", "WordPress", "PHP"],

@@ -70,4 +70,4 @@ The site is hosted on Vercel and connected to this repository. Each push to the 
 
 ## Contact
 
-shoaibzia42@gmail.com | [LinkedIn](https://www.linkedin.com/in/muhammad-shoaib-zia-5992b820b/)
+shoaibzia42@gmail.com | [LinkedIn](https://www.linkedin.com/in/muhammadshoaibzia/)
